@@ -1,0 +1,3 @@
+cut -d',' -f1,3 monan.csv > giatien.csv
+head -n 3 monan.csv > topmon.csv
+cat monan.csv monan1.csv > monan2.csv
